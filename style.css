@@ -1,0 +1,151 @@
+/* 🔹 Скидання стилів */
+.sekuya-regular {
+    font-family: "Sekuya", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Sekuya", system-ui, Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: grey;
+    color: #333;
+}
+
+/* 🔹 Навігація */
+header {
+    background: #222;
+    padding: 18px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff6600;
+    font-size: 24px;
+    transition: all .3s ease;
+}
+
+/* 🔹 Основний контейнер */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* 🔹 Кожна секція як блок із двома колонками */
+section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* дві колонки */
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+/* 🔹 Окремий пост */
+section div {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+section div img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+section div h4 {
+    font-size: 14px;
+    color: #888;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+section div h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+section div p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* 🔹 Кнопка */
+button {
+    background: #222;
+    color: #fff;
+    border: 2px;
+    padding: 12px 25px;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+/* Контейнер кнопки */
+.button-container {
+    display: flex;
+    justify-content: center;
+    /* вирівнює по горизонталі */
+    margin-top: 20px;
+}
+
+
+button:hover {
+    background: #e65c00;
+    font-family: "sekuya",system-ui;
+}
+
+/* 🔹 Адаптивність */
+@media (max-width: 768px) {
+    section {
+        grid-template-columns: 1fr;
+        /* одна колонка */
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    section div h1 {
+        font-size: 20px;
+    }
+
+    section div p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px;
+        font-size: 18px;
+
+    }}
